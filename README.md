@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Instagram Unfollower Checker
 
 A simple Python workflow to find Instagram accounts that you follow but do not follow you back.
@@ -108,3 +109,6 @@ webbrowser
 This project is for personal data analysis and learning purposes only.
 
 It does **not** automatically click unfollow buttons. It only opens profile pages in browser tabs so the user can manually review accounts.
+=======
+# instagram-unfollower-checker
+>>>>>>> 65080b82cbd11b6c187acb739f434c9aee9a68db
